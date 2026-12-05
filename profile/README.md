@@ -1,6 +1,6 @@
 # Airbox
 
-WhatsApp and Instagram messaging API for businesses in Kazakhstan and the CIS. Send and receive messages from any system through one REST API, with signed webhooks. One price per connected number, and no markup on messages.
+WhatsApp and Instagram messaging API. Send and receive messages from any system through one REST API, with signed webhooks. One price per connected number, and no markup on messages.
 
 - [Docs](https://airbox.kz/en/docs)
 - [API reference](https://airbox.kz/en/docs/api) and [openapi.json](https://airbox.kz/openapi.json)
