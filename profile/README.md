@@ -2,11 +2,11 @@
 
 WhatsApp and Instagram messaging API. Send and receive messages from any system through one REST API, with signed webhooks. One price per connected number, and no markup on messages.
 
-- [airbox.kz](https://airbox.kz/en)
-- [Docs](https://airbox.kz/en/docs)
-- [API reference](https://airbox.kz/en/docs/api) and [openapi.json](https://airbox.kz/openapi.json)
-- [llms-full.txt](https://airbox.kz/llms-full.txt): the whole API in one file for coding agents
-- [Pricing](https://airbox.kz/en/pricing)
+- [airboxhq.dev](https://airboxhq.dev)
+- [Docs](https://airboxhq.dev/docs)
+- [API reference](https://airboxhq.dev/docs/api) and [openapi.json](https://airboxhq.dev/openapi.json)
+- [llms-full.txt](https://airboxhq.dev/llms-full.txt): the whole API in one file for coding agents
+- [Pricing](https://airboxhq.dev/pricing)
 - [Sign up](https://app.airbox.kz/signup): a test key at once, which sends to a simulator
 
 ## SDKs
