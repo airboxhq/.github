@@ -32,8 +32,10 @@ A runnable project for each stack, sending one WhatsApp message.
 | Express             | [airbox-express-example](https://github.com/airboxhq/airbox-express-example)           |
 | Hono                | [airbox-hono-example](https://github.com/airboxhq/airbox-hono-example)                 |
 | Astro               | [airbox-astro-example](https://github.com/airboxhq/airbox-astro-example)               |
+| NestJS              | [airbox-nestjs-example](https://github.com/airboxhq/airbox-nestjs-example)             |
 | PHP                 | [airbox-php-example](https://github.com/airboxhq/airbox-php-example)                   |
 | Laravel             | [airbox-laravel-example](https://github.com/airboxhq/airbox-laravel-example)           |
+| Symfony             | [airbox-symfony-example](https://github.com/airboxhq/airbox-symfony-example)           |
 | Python              | [airbox-python-example](https://github.com/airboxhq/airbox-python-example)             |
 | Python with asyncio | [airbox-python-async-example](https://github.com/airboxhq/airbox-python-async-example) |
 | FastAPI             | [airbox-fastapi-example](https://github.com/airboxhq/airbox-fastapi-example)           |
@@ -42,4 +44,5 @@ A runnable project for each stack, sending one WhatsApp message.
 | Go                  | [airbox-go-example](https://github.com/airboxhq/airbox-go-example)                     |
 | Rust                | [airbox-rust-example](https://github.com/airboxhq/airbox-rust-example)                 |
 | .NET                | [airbox-dotnet-example](https://github.com/airboxhq/airbox-dotnet-example)             |
+| ASP.NET             | [airbox-aspnet-example](https://github.com/airboxhq/airbox-aspnet-example)             |
 | cURL, HTTPie, wget  | [airbox-rest-example](https://github.com/airboxhq/airbox-rest-example)                 |
