@@ -7,7 +7,7 @@ WhatsApp and Instagram messaging API. Send and receive messages from any system 
 - [API reference](https://airboxhq.dev/docs/api) and [openapi.json](https://airboxhq.dev/openapi.json)
 - [llms-full.txt](https://airboxhq.dev/llms-full.txt): the whole API in one file for coding agents
 - [Pricing](https://airboxhq.dev/pricing)
-- [Sign up](https://app.airbox.kz/signup): a test key at once, which sends to a simulator
+- [Sign up](https://app.airboxhq.dev/signup): a test key at once, which sends to a simulator
 
 ## SDKs
 
