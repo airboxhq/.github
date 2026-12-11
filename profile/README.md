@@ -1,5 +1,7 @@
 # Airbox
 
+[![mcptry](https://mcptry.com/badge/dev.airboxhq/api)](https://mcptry.com/servers/dev.airboxhq/api)
+
 WhatsApp and Instagram messaging API. Send and receive messages from any system through one REST API, with signed webhooks. One price per connected number, and no markup on messages.
 
 - [airboxhq.dev](https://airboxhq.dev)
