@@ -14,6 +14,15 @@ WhatsApp and Instagram messaging API. Send and receive messages from any system 
 
 `https://mcp.airboxhq.dev/mcp`, over Streamable HTTP. It sends and reads messages on the simulator and searches the docs. Your agent signs in through the browser, or sends a test key. [Setup for each agent](https://airboxhq.dev/docs/mcp). In the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=dev.airboxhq) as `dev.airboxhq/api`.
 
+## CLI
+
+```bash
+brew install airboxhq/tap/airbox
+npx @airboxhq/cli --help
+```
+
+Messages, contacts, templates and the docs from a terminal, in JSON for scripts and agents. [Docs](https://airboxhq.dev/docs/cli), source in [airboxhq/cli](https://github.com/airboxhq/cli).
+
 ## For coding agents
 
 - [Agent skill](https://airboxhq.dev/docs/skill) for Claude Code, Codex, Cursor, Copilot, Gemini CLI and the Claude apps: `npx skills add airboxhq/skills`. Its source is [airboxhq/skills](https://github.com/airboxhq/skills)
