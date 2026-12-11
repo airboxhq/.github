@@ -5,9 +5,14 @@ WhatsApp and Instagram messaging API. Send and receive messages from any system 
 - [airboxhq.dev](https://airboxhq.dev)
 - [Docs](https://airboxhq.dev/docs)
 - [API reference](https://airboxhq.dev/docs/api) and [openapi.json](https://airboxhq.dev/openapi.json)
-- [llms-full.txt](https://airboxhq.dev/llms-full.txt): the whole API in one file for coding agents
 - [Pricing](https://airboxhq.dev/pricing)
 - [Sign up](https://app.airboxhq.dev/signup): a test key at once, which sends to a simulator
+
+## For coding agents
+
+- [Agent skill](https://airboxhq.dev/docs/skill) for Claude Code, Codex, Cursor, Copilot, Gemini CLI and the Claude apps: `npx skills add airboxhq/skills`. Its source is [airboxhq/skills](https://github.com/airboxhq/skills)
+- [MCP servers](https://airboxhq.dev/docs/mcp): `https://mcp.airboxhq.dev/mcp` with a test key sends on the simulator and searches the docs, and `https://airboxhq.dev/mcp` searches the docs with no key
+- [llms-full.txt](https://airboxhq.dev/llms-full.txt): the whole API in one file
 
 ## SDKs
 
