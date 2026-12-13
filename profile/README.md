@@ -2,7 +2,7 @@
 
 [![mcptry](https://mcptry.com/badge/dev.airboxhq/api)](https://mcptry.com/servers/dev.airboxhq/api)
 
-WhatsApp and Instagram messaging API. Send and receive messages from any system through one REST API, with signed webhooks. One price per connected number, and no markup on messages.
+WhatsApp and Instagram messaging API, built on Meta's official APIs. Send and receive messages from any system through one REST API, with signed webhooks. One price per connected WhatsApp number or Instagram account, and no markup on messages.
 
 - [airboxhq.dev](https://airboxhq.dev)
 - [Docs](https://airboxhq.dev/docs)
@@ -12,7 +12,7 @@ WhatsApp and Instagram messaging API. Send and receive messages from any system 
 
 ## MCP server
 
-`https://mcp.airboxhq.dev/mcp`, over Streamable HTTP. It sends and reads messages on the simulator and searches the docs. Your agent signs in through the browser, or sends a test key. [Setup for each agent](https://airboxhq.dev/docs/mcp). In the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=dev.airboxhq) as `dev.airboxhq/api`.
+`https://mcp.airboxhq.dev/mcp`, over Streamable HTTP. It sends and reads messages on the simulator, lists and makes workspaces, shows the webhook events of test messages and searches the docs. Your agent signs in through the browser, or sends a test key. [Setup for each agent](https://airboxhq.dev/docs/mcp). In the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=dev.airboxhq) as `dev.airboxhq/api`.
 
 ## CLI
 
@@ -21,11 +21,12 @@ brew install airboxhq/tap/airbox
 npx @airboxhq/cli --help
 ```
 
-Messages, contacts, templates and the docs from a terminal, in JSON for scripts and agents. [Docs](https://airboxhq.dev/docs/cli), source in [airboxhq/cli](https://github.com/airboxhq/cli).
+Messages, contacts, templates, workspaces and the docs from a terminal, in JSON for scripts and agents. An agent signs up with `airbox signup` and the person claims it with `airbox claim`. `airbox webhooks listen` forwards test events to your machine. [Docs](https://airboxhq.dev/docs/cli), source in [airboxhq/cli](https://github.com/airboxhq/cli).
 
 ## For coding agents
 
-- [Agent skill](https://airboxhq.dev/docs/skill) for Claude Code, Codex, Cursor, Copilot, Gemini CLI and the Claude apps: `npx skills add airboxhq/skills`. Its source is [airboxhq/skills](https://github.com/airboxhq/skills)
+- [Agent skills](https://airboxhq.dev/docs/skill) for Claude Code, Codex, Cursor, Copilot, Gemini CLI and the Claude apps: setup, webhooks and templates, with `npx skills add airboxhq/skills`. Their source and a Claude Code plugin are in [airboxhq/skills](https://github.com/airboxhq/skills)
+- [Agent sign-up](https://airboxhq.dev/docs/agent-signup): an agent signs up with no account or key and works on the simulator at once. To go live, the person claims its workspace with a code. [auth.md](https://airboxhq.dev/auth.md) lists the endpoints
 - [llms-full.txt](https://airboxhq.dev/llms-full.txt): the whole API in one file
 
 ## SDKs
