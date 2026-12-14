@@ -26,7 +26,7 @@ Messages, contacts, templates, workspaces and the docs from a terminal, in JSON 
 ## For coding agents
 
 - [Agent skills](https://airboxhq.dev/docs/skill) for Claude Code, Codex, Cursor, Copilot, Gemini CLI and the Claude apps: setup, webhooks and templates, with `npx skills add airboxhq/skills`. Their source and a Claude Code plugin are in [airboxhq/skills](https://github.com/airboxhq/skills)
-- [Agent sign-up](https://airboxhq.dev/docs/agent-signup): an agent signs up with no account or key and works on the simulator at once. To go live, the person claims its workspace with a code. [auth.md](https://airboxhq.dev/auth.md) lists the endpoints
+- [Agent sign-up](https://airboxhq.dev/docs/agent-signup): an agent signs up with no account or key and works on the simulator at once. To go live, the person claims its workspace with a code.
 - [llms-full.txt](https://airboxhq.dev/llms-full.txt): the whole API in one file
 
 ## SDKs
